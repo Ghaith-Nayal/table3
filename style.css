@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(201, 199, 199);
+    margin-top: 100px;
+    margin-bottom: 200px;
+    margin-left: 500px;
+    margin-right: 500px;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+    text-align: left;
+    padding: 100px;
+}
+
+table caption {
+    text-align: left;
+}
+
+table thead {
+    color: black;
+}
+
+table tbody {
+    color: black;
+    background-color: white;
+}
+
+.pic {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+}
+
+.btn1 {
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 3px;
+padding: 5px;
+}
+
+.btn2 {
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 3px;
+padding: 5px;
+}
